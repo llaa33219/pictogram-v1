@@ -1,0 +1,1422 @@
+{
+ "O001_information_board": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O002_direction_arrow": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O003_map": {
+  "n": 4,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O004_you_are_here_sign": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O005_floor_indicator": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O006_room_number_sign": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O007_call_bell": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O008_queue_number_ticket": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O009_corridor": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O010_emergency_exit": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O011_assembly_point": {
+  "n": 5,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O012_aed": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O013_fire_extinguisher": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O014_emergency_call_point": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O015_wifi": {
+  "n": 4,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O016_bus": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O017_metro_train": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O018_train": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O019_taxi": {
+  "n": 4,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O020_bicycle": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O021_airplane": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O022_ferry": {
+  "n": 4,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O023_helicopter": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O024_parking": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O025_fuel_and_ev_charging": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O026_crosswalk": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O027_traffic_light": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O028_refrigerator": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O029_freezer": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O030_washing_machine": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O031_microwave": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O032_oven": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O033_rice_cooker": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O034_laptop": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O035_smartphone": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O036_tablet": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O037_monitor": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O038_cctv_camera": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O039_air_conditioner": {
+  "n": 4,
+  "elongated": 3,
+  "type": "object"
+ },
+ "O040_power_outlet": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O041_dining_table": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O042_frying_pan": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O043_pot": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O044_plate": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O045_cup": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O046_spoon": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O047_fork": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O048_coffee_machine": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O049_dishwasher": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O050_toothbrush": {
+  "n": 6,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O051_toothpaste_tube": {
+  "n": 4,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O052_soap": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O053_towel": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O054_paper_towel_roll": {
+  "n": 4,
+  "elongated": 3,
+  "type": "object"
+ },
+ "O055_face_mask": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O056_gloves": {
+  "n": 4,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O057_thermometer": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O058_pen": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O059_pencil": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O060_ruler": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O061_scissors": {
+  "n": 3,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O062_adhesive_tape": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O063_notebook": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O064_clipboard": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O065_binder": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O066_name_badge": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O067_hat": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O068_shoes": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O069_slippers": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O070_handbag": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O071_backpack": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O072_umbrella": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O073_flashlight": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O074_wallet": {
+  "n": 4,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O075_chair": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O076_sofa": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O077_bed": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O078_chest_of_drawers": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O079_wardrobe": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O080_floor_lamp": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O081_thermometer_wall": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O082_recycling_bin": {
+  "n": 4,
+  "elongated": 3,
+  "type": "object"
+ },
+ "O083_warning_sign": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O084_prohibition_sign": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O085_mandatory_sign": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O086_caution_sign": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O087_hard_hat": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O088_safety_shoes": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O089_vending_machine": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O090_locker": {
+  "n": 5,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O091_ball": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O092_helmet": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O093_glasses": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O094_book": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O095_musical_instrument": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O096_open_door": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O097_locked_padlock": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O098_in_use_sign": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O099_no_smoking_prohibition": {
+  "n": 7,
+  "elongated": 3,
+  "type": "object"
+ },
+ "O100_hot_water": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O101_rocky_planet": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O102_rocky_moon": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O103_icy_moon": {
+  "n": 10,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O104_gas_planet": {
+  "n": 2,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O105_ringed_gas_giant": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O106_earth": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O107_planet_with_moons": {
+  "n": 6,
+  "elongated": 1,
+  "type": "object"
+ },
+ "O108_sun": {
+  "n": 9,
+  "elongated": 4,
+  "type": "object"
+ },
+ "O109_moon": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O110_star": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O111_spiral_galaxy": {
+  "n": 5,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O112_elliptical_galaxy": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O113_comet": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O114_meteoroid": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O115_flying_saucer": {
+  "n": 3,
+  "elongated": 2,
+  "type": "object"
+ },
+ "O116_mountain": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O117_large_boulder": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O118_pebbles": {
+  "n": 3,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O119_mycelium": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O120_medieval_greatsword": {
+  "n": 2,
+  "elongated": 0,
+  "type": "object"
+ },
+ "O121_mace": {
+  "n": 1,
+  "elongated": 0,
+  "type": "object"
+ },
+ "P001_security_guard": {
+  "n": 5,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P002_police_officer": {
+  "n": 12,
+  "elongated": 3,
+  "type": "person"
+ },
+ "P003_traffic_police_officer": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P004_firefighter": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P005_rescue_worker": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P006_knight": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P007_doctor": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P008_nurse": {
+  "n": 5,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P009_pharmacist": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P010_dental_hygienist": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P011_dietitian": {
+  "n": 9,
+  "elongated": 4,
+  "type": "person"
+ },
+ "P012_physiotherapist": {
+  "n": 3,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P013_mental_health_counselor": {
+  "n": 6,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P014_emergency_medical_technician": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P015_university_professor": {
+  "n": 4,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P016_elementary_school_teacher": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P017_kindergarten_teacher": {
+  "n": 8,
+  "elongated": 4,
+  "type": "person"
+ },
+ "P018_special_education_teacher": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P019_academy_instructor": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P020_student": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P021_graduate_student": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P022_language_student": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P023_office_worker": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P024_manager": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P025_salesperson": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P026_customer_service_agent": {
+  "n": 9,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P027_recruiter": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P028_accountant": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P029_tax_accountant": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P030_lawyer": {
+  "n": 4,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P031_notary": {
+  "n": 5,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P032_real_estate_agent": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P033_courier": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P034_food_delivery_rider": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P035_postal_carrier": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P036_taxi_driver": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P037_bus_driver": {
+  "n": 6,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P038_tram_driver": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P039_truck_driver": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P040_pilot": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P041_astronaut": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P042_flight_attendant": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P043_ship_captain": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P044_cook": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P045_waiter": {
+  "n": 4,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P046_barista": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P047_landscaper": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P048_farmer": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P049_carpenter": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P050_caveman": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P051_hairdresser": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P052_person_walking": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P053_person_walking_fast": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P054_person_running": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P055_person_standing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P056_person_sitting": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P057_person_crouching": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P058_person_kneeling": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P059_person_lying_down": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P060_person_climbing_stairs": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P061_person_descending_stairs": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P062_person_on_escalator": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P063_person_in_elevator": {
+  "n": 4,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P064_person_pressing_elevator_button": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P065_person_in_queue": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P066_person_waiting": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P067_person_opening_door": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P068_person_closing_door": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P069_person_walking_in_corridor": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P070_person_pointing_direction": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P071_person_waving": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P072_person_beckoning": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P073_people_shaking_hands": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P074_people_hugging": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P075_people_high-fiving": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P076_person_clapping": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P077_person_dancing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P078_person_singing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P079_person_playing_instrument": {
+  "n": 6,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P080_person_riding_bicycle": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P081_person_on_skateboard": {
+  "n": 3,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P082_person_skating": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P083_runner": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P084_person_jumping_rope": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P085_baseball_batter": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P086_basketball_player": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P087_soccer_player_kicking": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P088_tennis_player_swinging": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P089_person_swimming": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P090_person_hiking": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P091_person_fishing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P092_person_sleeping": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P093_person_stretching_arms": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P094_person_yawning": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P095_person_stretching": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P096_person_in_yoga_pose": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P097_person_carrying_heavy_load": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P098_person_pulling_luggage": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P099_person_walking_with_umbrella": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P100_person_skydiving": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P101_sniper_aiming": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P102_terrorist_with_bomb": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P103_adult_man": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P104_adult_woman": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P105_teenager": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P106_young_boy": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P107_young_girl": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P108_baby": {
+  "n": 5,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P109_elderly_man": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P110_elderly_woman": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P111_pregnant_woman": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P112_person_in_wheelchair": {
+  "n": 7,
+  "elongated": 5,
+  "type": "person"
+ },
+ "P113_person_with_cane": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P114_person_on_crutches": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P115_blind_person_reading_braille": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P116_deaf_person_using_sign_language": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P117_person_with_developmental_disability": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P118_left-handed_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P119_couple": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P120_parent_and_child": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P121_three-generation_family": {
+  "n": 6,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P122_adult_helping_elderly_person": {
+  "n": 5,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P123_parent_holding_baby": {
+  "n": 6,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P124_person_pushing_stroller": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P125_group_of_students": {
+  "n": 5,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P126_teacher_and_students": {
+  "n": 8,
+  "elongated": 3,
+  "type": "person"
+ },
+ "P127_colleagues_at_work": {
+  "n": 9,
+  "elongated": 4,
+  "type": "person"
+ },
+ "P128_people_in_a_meeting": {
+  "n": 12,
+  "elongated": 4,
+  "type": "person"
+ },
+ "P129_people_dining_together": {
+  "n": 9,
+  "elongated": 2,
+  "type": "person"
+ },
+ "P130_group_of_tourists": {
+  "n": 6,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P131_sports_team": {
+  "n": 6,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P132_crowd": {
+  "n": 10,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P133_people_standing_in_line": {
+  "n": 8,
+  "elongated": 3,
+  "type": "person"
+ },
+ "P134_audience_in_stands": {
+  "n": 37,
+  "elongated": 4,
+  "type": "person"
+ },
+ "P135_cardiac_arrest": {
+  "n": 7,
+  "elongated": 1,
+  "type": "person"
+ },
+ "P136_brainwashing": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P137_hypnosis": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P138_astrology": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P139_happy_person": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P140_laughing_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P141_sad_person": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P142_crying_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P143_angry_person": {
+  "n": 8,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P144_tired_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P145_surprised_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P146_scared_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P147_confused_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P148_shy_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P149_sleepy_person": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P150_person_in_pain": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P151_injured_person": {
+  "n": 5,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P152_person_feeling_cold": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P153_person_feeling_hot": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P154_worried_person": {
+  "n": 1,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P155_person_thinking": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P156_nervous_person": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P157_person_alone": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P158_person_coughing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P159_person_sneezing": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P160_person_eating": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P161_person_hallucinating": {
+  "n": 3,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P162_person_fainted": {
+  "n": 2,
+  "elongated": 0,
+  "type": "person"
+ },
+ "P163_person_hypomanic": {
+  "n": 4,
+  "elongated": 0,
+  "type": "person"
+ }
+}
